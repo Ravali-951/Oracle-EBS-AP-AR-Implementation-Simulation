@@ -1,0 +1,2 @@
+TestCaseID,Scenario,Steps,ExpectedResult,ActualResult
+TC001,Create Supplier,Create supplier with payment terms,Supplier created,

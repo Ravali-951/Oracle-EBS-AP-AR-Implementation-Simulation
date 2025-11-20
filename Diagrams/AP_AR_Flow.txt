@@ -1,0 +1,2 @@
+Supplier -> Invoice -> Validation -> Accounting -> Payment
+Customer -> Invoice -> Receipt -> Accounting
